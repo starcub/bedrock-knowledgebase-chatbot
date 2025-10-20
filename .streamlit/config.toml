@@ -1,0 +1,12 @@
+[client]
+
+
+[server]
+headless = true
+port = 8080
+enableCORS = false
+corsAllowedOrigins =['*']
+enableXsrfProtection = false
+address = "0.0.0.0"
+baseUrlPath = ""
+enableWebsocketCompression = false

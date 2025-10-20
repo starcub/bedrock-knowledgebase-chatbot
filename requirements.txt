@@ -1,0 +1,5 @@
+boto3>=1.40.40
+streamlit>=1.37.0
+python-dotenv>=1.0.1
+botocore>=1.40.40
+requests>=2.32.0
